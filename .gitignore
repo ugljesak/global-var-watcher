@@ -1,0 +1,6 @@
+# for build files
+build/
+
+# for IDE files
+.vscode/
+
